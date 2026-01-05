@@ -109,7 +109,7 @@ export default function Home() {
             >
               <Upload className="h-12 w-12 mx-auto text-muted-foreground" />
               <div className="space-y-2">
-                <Label htmlFor="file-upload" className="cursor-pointer">
+                <Label htmlFor="file-upload" className="cursor-pointer block text-center">
                   <span className="text-primary font-medium hover:underline">Upload file</span> or drag & drop
                 </Label>
                 <Input
